@@ -11,6 +11,8 @@
 | [**PDAS** · Data Analysis Studio](https://github.com/andyr3135-oss/Data-Studio) | 엑셀을 넣으면 통계 분석부터 보고서까지 |
 | [**PIOC** · IT Operations Center](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC) | 사진으로 접수하는 사내 IT 지원과 자동 배정 |
 
+작은 도구 · [**dot-whale**](https://github.com/andyr3135-oss/dot-whale): Claude Code와 ChatGPT·Claude 웹이 일하는 중인지 도트 고래로 알려 주는 Windows 창
+
 ![Python](https://img.shields.io/badge/Python-0c3150?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-0c3150?logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0c3150?logo=fastapi&logoColor=white)
