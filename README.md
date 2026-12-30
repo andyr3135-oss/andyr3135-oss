@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="C.H.C GIT: 심해를 헤엄치는 혹등고래">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/whale-banner-still.png">
+    <img src="assets/whale-banner.webp" width="100%" alt="C.H.C GIT: 햇살이 내려오는 바다를 천천히 헤엄치다 깊은 곳으로 잠수하는 혹등고래">
+  </picture>
 </p>
 
 인프라를 배우며 직접 쓰는 도구를 만듭니다. 네 제품은 같은 고래 심볼을 쓰고, 모두 내 PC에서 실행됩니다.
