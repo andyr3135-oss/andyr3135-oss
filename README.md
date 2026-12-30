@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/whale-banner-still.png">
-    <img src="assets/whale-banner.webp" width="100%" alt="C.H.C GIT: 햇살이 내려오는 바다를 천천히 헤엄치다 깊은 곳으로 잠수하는 혹등고래">
+    <img src="assets/whale-banner.webp" width="100%" alt="C.H.C GIT: 햇살이 내려오는 바다에 그림자로 나타나 헤엄치다 깊은 곳으로 잠수하는 혹등고래">
   </picture>
 </p>
 
